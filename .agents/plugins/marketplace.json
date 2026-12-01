@@ -1,0 +1,20 @@
+{
+  "name": "mengju",
+  "interface": {
+    "displayName": "梦剧AI Codex 插件市场"
+  },
+  "plugins": [
+    {
+      "name": "dramat-mengju",
+      "source": {
+        "source": "local",
+        "path": "./plugins/dramat-mengju"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Creativity"
+    }
+  ]
+}
